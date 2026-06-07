@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Smart Placement",
+  "description": "A comprehensive campus placement preparation portal with AI Mock Interviews, Company Prep Hubs, and Resources Library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Gramatika&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #0A0A0A;
+  --color-brand-sidebar: #080808;
+  --color-brand-panel: #121212;
+  --color-brand-glass: rgba(18, 18, 18, 0.85);
+  --color-brand-glass-border: rgba(255, 255, 255, 0.1);
+  --color-brand-primary: #C5A059;
+  --color-brand-primary-btn: #C5A059;
+  --color-brand-secondary: #E0E0E0;
+  --color-brand-accent: #8A6D3B;
+  
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Georgia", serif;
+  --font-display: "Georgia", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
+
+/* Glassmorphism utility classes styled in Sophisticated Dark */
+.glass-panel {
+  background: rgba(18, 18, 18, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-pill {
+  background: rgba(197, 160, 89, 0.05);
+  border: 1px solid rgba(197, 160, 89, 0.15);
+  backdrop-filter: blur(4px);
+}
+
+.glow-gold {
+  box-shadow: 0 0 30px rgba(197, 160, 89, 0.12);
+}
+
+.glow-indigo {
+  box-shadow: 0 0 25px rgba(197, 160, 89, 0.1);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.04);
+}
+
+.serif-display {
+  font-family: "Georgia", serif;
+}
+
+@keyframes wave {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
+.wave-bar {
+  animation: wave 1.2s ease-in-out infinite;
+}
+
